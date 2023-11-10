@@ -1,8 +1,4 @@
-# Scoring Rubric
-
-Choose whichever section to exclude or include where appropriate.
-
-## For Gameplay
+# For Gameplay
 
 The following section should preferably be reserved only after an appropriate amount of time has been spent playing the games to be evaluated.
 
@@ -20,7 +16,7 @@ The following section should preferably be reserved only after an appropriate am
 | Code Hosting | Code not hosted online anywhere. | Code is hosted on a coding repository (like GitHub) but has flaws which results in inability to compile and play the game once downloaded. | Code is properly hosted on a coding repository (like GitHub) and anyone is able to clone the repository, compile, and play the game with Godot. |
 | Game Executable | Executable file not available. | Executable file does not work. | Game is available to download and play immediately as a binary executable file. |
 
-## Presentation Points
+# Presentation Points
 
 These points are exclusively for use when evaluating the team presentation of the games.
 
