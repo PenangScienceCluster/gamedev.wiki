@@ -1,4 +1,11 @@
 # Scoring Rubric
+
+Choose whichever section to exclude or include where appropriate.
+
+## For Gameplay
+
+The following section should preferably be reserved only after an appropriate amount of time has been spent playing the games to be evaluated.
+
 |  | Poor (1) | Average (2) | Good (3) |
 | :-- | :-- | :-- | :-- |
 | Bugs | Game unplayable due to proliferation of unfixed bugs. | Some bugs found, but nothing gamebreaking. | No bugs found |
@@ -12,3 +19,13 @@
 | Music | No music used anywhere. | Incorrect usage of music and soundtracks that removes immersion from the game. | Appropriate use of music to enhance scenes in the game. |
 | Code Hosting | Code not hosted online anywhere. | Code is hosted on a coding repository (like GitHub) but has flaws which results in inability to compile and play the game once downloaded. | Code is properly hosted on a coding repository (like GitHub) and anyone is able to clone the repository, compile, and play the game with Godot. |
 | Game Executable | Executable file not available. | Executable file does not work. | Game is available to download and play immediately as a binary executable file. |
+
+## Presentation Points
+
+These points are exclusively for use when evaluating the team presentation of the games.
+
+|  | Poor (1) | Average (2) | Good (3) |
+| :-- | :-- | :-- | :-- |
+| Clarity | Unclear what the game is about. | Lacking details that cover some major parts of the game, but overall understandable. | Clear understanding of the type of game it is, the mechanics of play, and how it fits with the theme. |
+| Hype | No excitement generated. | Parts of the presentation are able to induce interest in the audience. | Able to engage the audience with exciting presentation that makes viewers want to play the game. |
+| Livestream | Livestream fails to convey any meaningful information. | Livestream conveys important information about the game, but lacks coherence or not engagingly presented. | Livestream video is able to thoroughly convey what the game is about, and also has engaging commentary throughout the game. |
